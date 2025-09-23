@@ -69,3 +69,6 @@ body::before {
   animation: equalizer 1s infinite ease-in-out;
 }
 
+html {
+  scroll-behavior: smooth;
+}
