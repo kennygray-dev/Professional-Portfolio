@@ -14,7 +14,7 @@ import SectionModal from "./components/SectionModal";
 
 const sections = [
   { title: "Projects.", image: "/prj.png" },
-  { title: "About.", image: "/abt.png" },
+  { title: "About.", image: "/abt4.png" },
   { title: "Articles.", image: "/artl2.png" },
 ];
 

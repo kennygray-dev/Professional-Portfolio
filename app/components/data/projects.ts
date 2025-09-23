@@ -20,7 +20,7 @@ export const projects = [
   {
     id: 3,
     title: "AdsVase",
-    image: "https://i.imgur.com/Hj7VZQt.png",
+    image: "https://i.imgur.com/ppxIssI.png",
     link: "https://www.adsvase.com/",
     description:
       "AdsVase helps people selling products or services advertise, gather engagement, and drive sales in a unique way.",
@@ -29,7 +29,7 @@ export const projects = [
   {
     id: 4,
     title: "Dakestel",
-    image: "https://i.imgur.com/T4i7bZU.png",
+    image: "https://i.imgur.com/ppxIssI.png",
     link: "https://dakestel-sales-management-application-p4fz.onrender.com/",
     description:
       "Dakestel is a sales management app featuring an admin dashboard for tracking and managing sales effectively.",

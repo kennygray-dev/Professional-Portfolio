@@ -55,7 +55,7 @@ body::before {
     linear-gradient(rgba(0, 0, 0, 0.051), rgba(0, 0, 0, 0.47)),
     url("/background5.png") no-repeat center center;
   background-size: cover;
-  filter: blur(1px);
+  filter: blur(5px);
   z-index: -2;
 }
 

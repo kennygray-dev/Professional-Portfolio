@@ -9,7 +9,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Ken's Portfolio",
+  title: "Ken's Portfolio | Frontend Developer",
   description: "A Portfolio showcasing Ken",
 };
 
