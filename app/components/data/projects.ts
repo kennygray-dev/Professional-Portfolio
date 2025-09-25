@@ -20,7 +20,7 @@ export const projects = [
   {
     id: 3,
     title: "AdsVase",
-    image: "https://i.imgur.com/ppxIssI.png",
+    image: "https://i.imgur.com/Hj7VZQt.png",
     link: "https://www.adsvase.com/",
     description:
       "AdsVase helps people selling products or services advertise, gather engagement, and drive sales in a unique way.",
